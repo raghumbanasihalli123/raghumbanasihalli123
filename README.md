@@ -1,16 +1,15 @@
-## Hi there 👋
-
-<!--
-**raghumbanasihalli123/raghumbanasihalli123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👋 Hi, I’m Raghu (@raghumbabasihalli123)
+<br>
+👀 I’m interested in AI, Machine Learning, Web Development, and C++
+<br>
+🌱 I’m currently learning JAVA, C++, DSA, and AI/ML
+<br>
+💼 I’m an AI & ML Engineering student from Bengaluru
+<br>
+🛠️ Skills: C++, Python, HTML, CSS, JavaScript, Git, AI/ML basics
+<br>
+💡 I enjoy building small real-world projects
+<br>
+📫 How to reach me: raghumbanasihalli@gmail.com
+<br>
+⚡ Fun fact: I love learning new technologies every day
